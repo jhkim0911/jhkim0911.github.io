@@ -56,9 +56,9 @@ conf:
     authors: Minkuk Kim, <strong>Junho Kim†</strong>, Seong Tae Kim†
     conference_short: NeurIPS
     conference: "Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026"
-    pdf: https://arxiv.org/pdf/
-    code: https://github.com/
-    page: https://interlive-team.github.io/
+    pdf: https://arxiv.org/pdf/2611.10337v1
+    code: https://github.com/KHU-AMI/TimeTraveler
+    page: https://geppa.github.io/TimeTraveler/
     bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/timetraveler.png
 
@@ -67,7 +67,7 @@ conf:
     conference_short: NeurIPS
     conference: "Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026"
     pdf: https://arxiv.org/pdf/2605.15764
-    code: https://github.com/
+    code: https://github.com/Social-Reaoning/grasp
     page: https://social-reaoning.github.io/grasp/
     bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/grasp.png
@@ -128,7 +128,7 @@ conf:
     conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings <strong>(CVPR)</strong>, 2026"
     pdf: https://openaccess.thecvf.com/content/CVPR2026F/papers/Boote_CoherentHand_Temporally_Consistent_3D_Hand_Trajectory_Synthesis_with_Semantic_Motion_CVPRF_2026_paper.pdf
     code: https://github.com/
-    page: https://github.io/
+    page: https://coherenthand.github.io/
     bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/coherenthand.png
 
