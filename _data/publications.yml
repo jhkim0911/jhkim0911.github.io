@@ -1,4 +1,24 @@
 preprint:
+  - title: "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics"
+    authors: <strong>Junho Kim</strong>, Leena Mathur, Houze Yang, Jeff Gustafson, Fiona Ryan, Sangmin Lee, James M. Rehg
+    conference_short: Under Review
+    conference: "Under Review"
+    pdf: https://arxiv.org/pdf/
+    code: https://github.com/
+    page: https://social-reaoning.github.io/socialdualis/
+    bibtex: https://scholar.googleusercontent.com/
+    image: ./assets/img/dualis.png
+
+  - title: "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization"
+    authors: Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy, Ozgur Kara, Dilek Hakkani-Tür, <strong>Junho Kim†</strong>, James M. Rehg†
+    conference_short: Under Review
+    conference: "Under Review"
+    pdf: https://arxiv.org/pdf/2611.33715
+    code: https://github.com/
+    page: https://keydeck-slide.github.io/
+    bibtex: https://scholar.googleusercontent.com/
+    image: ./assets/img/keydeck.png
+
   - title: "LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning"
     authors: Bang Xiao, Wenqi Jia, Ozgur Kara, Tiancheng Shen, Yibo Yang, Bolin Lai†, <strong>Junho Kim†</strong>, James M. Rehg†
     conference_short: Under Review
@@ -8,7 +28,6 @@ preprint:
     page: https://lerf-project.github.io/
     bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/lerf.png
-
 
   - title: "DIP-R1: Deep Inspection and Perception with RL Looking Through and Understanding Complex Scenes"
     authors: Sungjune Park*, Hyunjun Kim*, <strong>Junho Kim</strong>, Seongho Kim, Yong Man Ro
