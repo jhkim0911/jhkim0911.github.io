@@ -1,4 +1,14 @@
 preprint:
+  - title: "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation"
+    authors: Bikram Boote, Ozgur Kara, <strong>Junho Kim†</strong>, James M. Rehg†
+    conference_short: Under Review
+    conference: "Under Review"
+    pdf: https://arxiv.org/abs/
+    code: https://github.com/
+    page: https://github.com/
+    bibtex: https://scholar.googleusercontent.com/
+    image: ./assets/img/egostage.png
+
   - title: "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics"
     authors: <strong>Junho Kim</strong>, Leena Mathur, Houze Yang, Jeff Gustafson, Fiona Ryan, Sangmin Lee, James M. Rehg
     conference_short: Under Review
