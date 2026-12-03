@@ -19,6 +19,16 @@ preprint:
     bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/dualis.png
 
+  - title: "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video"
+    authors: Wenqi Jia, <strong>Junho Kim</strong>, James M. Rehg
+    conference_short: Under Review
+    conference: "Under Review"
+    pdf: https://arxiv.org/abs/2612.01173
+    code: https://github.com/
+    page: https://vjwq.github.io/RePin/
+    bibtex: https://scholar.googleusercontent.com/
+    image: ./assets/img/repin.png
+
   - title: "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization"
     authors: Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy, Ozgur Kara, Dilek Hakkani-Tür, <strong>Junho Kim†</strong>, James M. Rehg†
     conference_short: Under Review
