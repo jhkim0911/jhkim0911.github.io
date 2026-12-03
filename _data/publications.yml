@@ -6,7 +6,6 @@ preprint:
     pdf: https://arxiv.org/abs/
     code: https://github.com/
     page: https://github.com/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/egostage.png
 
   - title: "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics"
@@ -16,7 +15,6 @@ preprint:
     pdf: https://arxiv.org/abs/2612.01202
     code: https://github.com/
     page: https://social-reaoning.github.io/socialdualis/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/dualis.png
 
   - title: "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video"
@@ -26,7 +24,6 @@ preprint:
     pdf: https://arxiv.org/abs/2612.01173
     code: https://github.com/
     page: https://vjwq.github.io/RePin/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/repin.png
 
   - title: "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization"
@@ -36,7 +33,6 @@ preprint:
     pdf: https://arxiv.org/pdf/2611.33715
     code: https://github.com/
     page: https://keydeck-slide.github.io/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/keydeck.png
 
   - title: "LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning"
@@ -46,7 +42,6 @@ preprint:
     pdf: https://arxiv.org/pdf/2609.36219
     code: https://github.com/bangx7/LeRF
     page: https://lerf-project.github.io/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/lerf.png
 
   - title: "DIP-R1: Deep Inspection and Perception with RL Looking Through and Understanding Complex Scenes"
@@ -56,7 +51,6 @@ preprint:
     pdf: https://arxiv.org/abs/2505.23179
     code: https://github.com/IVY-LVLM/
     page: https://ivy-lvlm.github.io/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:x68wkeGGGbYJ:scholar.google.com/&output=citation&scisdr=CgLKDY4MENbyvowdHP0:AAZF9b8AAAAAaD0bBP1HgeoGeSdrrfdqpWgz360&scisig=AAZF9b8AAAAAaD0bBJVahvN1kurGIuB4yP0mVg0&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/deepr1.png
 
   - title: "Look Every Frame All at Once: Video-Ma<sup>2</sup>mba for Efficient Long-form Video Understanding with Multi-Axis Gradient Checkpointing"
@@ -66,7 +60,6 @@ preprint:
     pdf: https://arxiv.org/abs/2411.19460
     code: https://github.com/IVY-LVLM/Video-MA2MBA
     page: https://ivy-lvlm.github.io/Video-MA2MBA/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:ftMncuLJji4J:scholar.google.com/&output=citation&scisdr=CgLKDY4MENbyvowdh6Q:AAZF9b8AAAAAaD0bn6RuPe5ePEQ-Fqgfx6W1H6M&scisig=AAZF9b8AAAAAaD0bnzNCmyLFRYD5pqB8YIGsmPM&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/mamba.png
 
 jour:
@@ -76,7 +69,6 @@ jour:
     conference: "Pattern Recognition <strong>(PR)</strong>, 2025"
     pdf: https://arxiv.org/abs/2310.07379
     code: https://github.com/ByungKwanLee/Causal-Unsupervised-Segmentation
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/iclr24.png
     notes: IF = 7.6
     
@@ -86,7 +78,6 @@ jour:
     conference: "IEEE Transactions on Image Processing <strong>(TIP)</strong>, 2021"
     pdf: https://ieeexplore.ieee.org/abstract/document/9633238
     code: https://github.com/jhkim0911/Robust-Perturbation
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:rxUYiweUpxUJ:scholar.google.com/&output=citation&scisdr=ChW4VDC-EPmy-xGSUTY:ABFrs3wAAAAAZLWUSTax18N41XJ6wgnKDTOQwwg&scisig=ABFrs3wAAAAAZLWUSVHUKfN9-3y0XAK0BqC2cOI&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1
     image: ./assets/img/tip.PNG
     notes: IF = 10.856
 
@@ -98,7 +89,6 @@ conf:
     pdf: https://arxiv.org/pdf/2611.10337v1
     code: https://github.com/KHU-AMI/TimeTraveler
     page: https://geppa.github.io/TimeTraveler/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/timetraveler.png
 
   - title: "GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions"
@@ -108,7 +98,6 @@ conf:
     pdf: https://arxiv.org/pdf/2605.15764
     code: https://github.com/Social-Reaoning/grasp
     page: https://social-reaoning.github.io/grasp/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/grasp.png
 
   - title: "PRISM: Predictive Recomposition via Semantic Latent Decomposition for View-invariant Video Representation Learning"
@@ -118,7 +107,6 @@ conf:
     pdf: https://arxiv.org/pdf/2608.30388v1
     code: https://github.com/litcoderr/prism
     page: https://litcoderr.github.io/prism_page/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/prism.png
 
   - title: "ConvDeck: Conversational Paper-to-Slide Generation via Stage-Specific User Feedback"
@@ -128,7 +116,6 @@ conf:
     pdf: https://arxiv.org/pdf/2609.00226
     code: https://github.com/RehgLab/ConvDeck
     page: https://convdeck.github.io/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/convdeck.png
 
   - title: "STRIDE: When to Speak Meets Sequence Denoising for Streaming Video Understanding"
@@ -138,7 +125,6 @@ conf:
     pdf: https://arxiv.org/abs/2603.27593
     code: https://github.com/interlive-team/STRIDE
     page: https://interlive-team.github.io/STRIDE/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/stride.png
 
   - title: "Narrative-Driven Paper-to-Slide Generation via ArcDeck"
@@ -148,7 +134,6 @@ conf:
     pdf: https://arxiv.org/abs/2604.11969
     code: https://github.com/RehgLab/ArcDeck
     page: https://arcdeck.org/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/arcdeck.png
 
   - title: "CAPA: Contribution-Aware Pruning and FFN Approximation for Efficient Large Vision-Language Models"
@@ -158,7 +143,6 @@ conf:
     pdf: https://arxiv.org/abs/2602.00247
     code: https://github.com/
     page: https://github.io/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/capa.png
 
   - title: "CoherentHand: Temporally Consistent 3D Hand Trajectory Synthesis with Semantic Motion Priors"
@@ -168,7 +152,6 @@ conf:
     pdf: https://openaccess.thecvf.com/content/CVPR2026F/papers/Boote_CoherentHand_Temporally_Consistent_3D_Hand_Trajectory_Synthesis_with_Semantic_Motion_CVPRF_2026_paper.pdf
     code: https://github.com/
     page: https://coherenthand.github.io/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/coherenthand.png
 
   - title: "ReFoCUS: Reinforcement-guided Frame Optimization for Contextual Understanding"
@@ -178,7 +161,6 @@ conf:
     pdf: https://arxiv.org/abs/2506.01274
     code: https://github.com/interlive-team/ReFoCUS
     page: https://interlive-team.github.io/ReFoCUS/
-    bibtex: https://scholar.googleusercontent.com/
     image: ./assets/img/refocus_v2.png
     
   - title: "SALOVA: Segment-Augmented Long Video Assistant for Targeted Retrieval and Routing in Long-Form Video Analysis"
@@ -188,7 +170,6 @@ conf:
     pdf: https://arxiv.org/abs/2411.16173
     code: https://github.com/IVY-LVLM/SALOVA
     page: https://ivy-lvlm.github.io/SALOVA/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:XtUwbpJduLgJ:scholar.google.com/&output=citation&scisdr=CgLKDY4MENbyvowdJFA:AAZF9b8AAAAAaD0bPFD_smpVIq6BpnIY8wP0rpc&scisig=AAZF9b8AAAAAaD0bPHm8EDc1xz-59chjDjZf2Vo&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/salova.png
     
   - title: "CODE: Contrasting Self-generated Description to Combat Hallucination in Large Multi-modal Models"
@@ -198,7 +179,6 @@ conf:
     pdf: https://arxiv.org/abs/2406.01920
     code: https://github.com/IVY-LVLM/CODE
     page: https://ivy-lvlm.github.io/CODE/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:Znm2zlB7NWQJ:scholar.google.com/&output=citation&scisdr=ClE_kdcMENbysMUld8o:AFWwaeYAAAAAZnQjb8rS2znn2mUJHwYeHkhA_Ps&scisig=AFWwaeYAAAAAZnQjbyuRUXa-UwIwpI2HGBdBdZo&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/CODE_overview.png
     
   - title: "What if...?: Thinking Counterfactual Keywords Helps to Mitigate Hallucination in Large Multi-modal Models"
@@ -208,7 +188,6 @@ conf:
     pdf: https://arxiv.org/abs/2403.13513
     code: https://github.com/IVY-LVLM/Counterfactual-Inception
     page: https://ivy-lvlm.github.io/Counterfactual-Inception/
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:q-onfPLRV6UJ:scholar.google.com/&output=citation&scisdr=CgLKDY4MENbyvowdT3A:AAZF9b8AAAAAaD0bV3AAJF3eN-7jPtoQbu4mCDI&scisig=AAZF9b8AAAAAaD0bVzJgLZBOqUZrYB0Nc_qtvl8&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/cf_overview.png
     
   - title: "Mitigating Adversarial Vulnerability through Causal Parameter Estimation by Adversarial Double Machine Learning"
@@ -217,7 +196,6 @@ conf:
     conference: "IEEE/CVF International Conference on Computer Vision <strong>(ICCV)</strong>, 2023"
     pdf: https://arxiv.org/abs/2307.07250
     code: https://github.com/ByungKwanLee/Double-Debiased-Adversary
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:85cS-L3-GiwJ:scholar.google.com/&output=citation&scisdr=ClE_kdcMEKOy2YGrBfY:AFWwaeYAAAAAZSatHfa66qG7QCQqKTSuW6BxgrY&scisig=AFWwaeYAAAAAZSatHX2QzAp_-VtKXHntvh4bHNk&scisf=4&ct=citation&cd=-1&hl=en
     image: ./assets/img/iccv23.PNG
 
   - title: "Demystifying Causal Features on Adversarial Examples and Causal Inoculation for Robust Network by Adversarial Instrumental Variable Regression"
@@ -226,7 +204,6 @@ conf:
     conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2023"
     pdf: https://arxiv.org/abs/2303.01052
     code: https://github.com/ByungKwanLee/Causal-Adversarial-Instruments
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:GNzw-FHxD58J:scholar.google.com/&output=citation&scisdr=ChW4VDC-EPmy-xGUqS0:ABFrs3wAAAAAZLWSsS3gkjHW5mAxDYguq9o-doM&scisig=ABFrs3wAAAAAZLWSsZNu_BhA8h44nRcAxn8ZppQ&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1
     image: ./assets/img/cvpr23.PNG
 
   - title: "Masking Adversarial Damage: Finding Adversarial Saliency for Robust and Sparse Network"
@@ -235,7 +212,6 @@ conf:
     conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2022"
     pdf: https://arxiv.org/abs/2204.02738
     code: https://github.com/ByungKwanLee/Masking-Adversarial-Damage
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:BAyOeKJjf0IJ:scholar.google.com/&output=citation&scisdr=ChW4VDC-EPmy-xGVTgc:ABFrs3wAAAAAZLWTVge12t2-Au-a1vglVkYFh-s&scisig=ABFrs3wAAAAAZLWTVjuqn3-nKGXEsVQ2cQeigzs&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1 
     image: ./assets/img/cvpr22.PNG
 
   - title: "Distilling Robust and Non-Robust Features in Adversarial Examples by Information Bottleneck"
@@ -244,5 +220,4 @@ conf:
     conference: "Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2021"
     pdf: https://arxiv.org/abs/2204.02735
     code: https://github.com/ByungKwanLee/Adversarial-Information-Bottleneck
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:TM31g4AlI1EJ:scholar.google.com/&output=citation&scisdr=ChW4VDC-EPmy-xGVol4:ABFrs3wAAAAAZLWTul5y1djJBBok3z5Kx2DtcQQ&scisig=ABFrs3wAAAAAZLWTulAgA-MR3d8Bn7BxzN3-bNw&scisf=4&ct=citation&cd=-1&hl=en&scfhb=1
     image: ./assets/img/nips21.PNG
