@@ -35,15 +35,6 @@ preprint:
     page: https://keydeck-slide.github.io/
     image: ./assets/img/keydeck.png
 
-  - title: "LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning"
-    authors: Bang Xiao, Wenqi Jia, Ozgur Kara, Tiancheng Shen, Yibo Yang, Bolin Lai†, <strong>Junho Kim†</strong>, James M. Rehg†
-    conference_short: Under Review
-    conference: "Under Review"
-    pdf: https://arxiv.org/pdf/2609.36219
-    code: https://github.com/bangx7/LeRF
-    page: https://lerf-project.github.io/
-    image: ./assets/img/lerf.png
-
   - title: "DIP-R1: Deep Inspection and Perception with RL Looking Through and Understanding Complex Scenes"
     authors: Sungjune Park*, Hyunjun Kim*, <strong>Junho Kim</strong>, Seongho Kim, Yong Man Ro
     conference_short: Under Review
@@ -82,6 +73,15 @@ jour:
     notes: IF = 10.856
 
 conf:
+  - title: "LeRF: Learning Reference Coordinate Frames for Perspective Taking Reasoning"
+    authors: Bang Xiao, Wenqi Jia, Ozgur Kara, Tiancheng Shen, Yibo Yang, Bolin Lai†, <strong>Junho Kim†</strong>, James M. Rehg†
+    conference_short: ICLR
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027"
+    pdf: https://arxiv.org/pdf/2609.36219
+    code: https://github.com/bangx7/LeRF
+    page: https://lerf-project.github.io/
+    image: ./assets/img/lerf.png
+
   - title: "TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding"
     authors: Minkuk Kim, <strong>Junho Kim†</strong>, Seong Tae Kim†
     conference_short: NeurIPS
