@@ -3,10 +3,19 @@ preprint:
     authors: Bikram Boote, Ozgur Kara, <strong>Junho Kim†</strong>, James M. Rehg†
     conference_short: Under Review
     conference: "Under Review"
-    pdf: https://arxiv.org/abs/
+    pdf: https://arxiv.org/pdf/2612.15791
     code: https://github.com/
     page: https://github.com/
     image: ./assets/img/egostage.png
+
+  - title: "Time-Reversal On-Policy Distillation for Video LLMs"
+    authors: Samyak Jha*, Harshvardhan Saini*, <strong>Junho Kim†</strong>, James M. Rehg†
+    conference_short: Under Review
+    conference: "Under Review"
+    pdf: https://arxiv.org/pdf/2612.01875
+    code: https://github.com/
+    page: https://github.com/
+    image: ./assets/img/trod.png
 
   - title: "A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics"
     authors: <strong>Junho Kim</strong>, Leena Mathur, Houze Yang, Jeff Gustafson, Fiona Ryan, Sangmin Lee, James M. Rehg
